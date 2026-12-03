@@ -10,6 +10,6 @@ service:
   port: 8080
 
 postgres:
-  user: pymuser
-  password: pympassword
-  db: pymdb
+  user: pym
+  password: pym
+  db: pym
