@@ -3,10 +3,10 @@ name: Build and Deploy Pym
 on:
   push:
     branches: [ "main" ]
-    paths:
-      - 'pym-chart/**'
-      - '**.go'
-      - 'Dockerfile'
+#    paths:
+#      - 'pym-chart/**'
+#      - '**.go'
+#      - 'Dockerfile'
 
 jobs:
   build-and-deploy:
